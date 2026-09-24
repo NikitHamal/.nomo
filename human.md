@@ -1,31 +1,29 @@
 ![image:100x140](/assets/me.jpg)
 
-===== Nina Park =====
+===== Nikit Hamal =====
 
-Designer in Copenhagen.
+Android developer in Nepal.
 
-I make websites and printed things. I care about type, spacing, and the last 10%.
+I build Android apps and Django backends. Head of Operations at [Consica Labs](https://consicalabs.com/).
 
-Lately I work with small software companies on their sites.
+I also write short essays on philosophy — non-duality, self-observation, human connection.
 
-[Email](mailto:nina@example.com) · [Are.na](https://www.are.na)
+[Email](mailto:iamnikithamal@gmail.com) · [GitHub](https://github.com/NikitHamal) · [X](https://twitter.com/nikithamal) · [Site](https://nikit.is-a.dev/)
+
+===== Work =====
 
 ###### Selected work
 
-Harbor — website, 2026
-Kite — identity, 2025
-Weekend — own type project, since 2024
+[Lami Nepal](https://play.google.com/store/apps/details?id=com.laminepal.app&hl=en) — matrimonial & spiritual app
 
-===== Timeline =====
+[NEBians](https://nebians.consica.com.np/) — study app + backend for NEB students
 
-{{::2026::}}
+[AstroWeb](https://astroweb-bsi.pages.dev/) — free Vedic astrology web app
 
-Started working independently.
+(([Site](https://nikit.is-a.dev/)))
 
-{{::2024::}}
+===== Writing =====
 
-Left the studio.
+Short essays on philosophy, love, and consciousness.
 
-{{::2021::}}
-
-First job at a design office.
+(([All essays](https://nikit.is-a.dev/writings)))
